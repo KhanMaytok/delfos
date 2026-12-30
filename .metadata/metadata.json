@@ -1,12 +1,12 @@
 {
-  "name" : "delfos",
-	"id" : "",
-  "version" : "",
-  "supported_game_version" : "",
-  "short_description" : "",
-  "tags" : [],
-  "relationships" : [],
-  "game_custom_data" : {
-    "multiplayer_synchronized" : true
+  "name": "Delfos",
+  "id": "",
+  "version": "0.1.0",
+  "supported_game_version": "1.15.*",
+  "short_description": "Un mundo nuevo para los países de Victoria 3 en 1836.",
+  "tags": [],
+  "relationships": [],
+  "game_custom_data": {
+    "multiplayer_synchronized": true
   }
 }
